@@ -1,0 +1,22 @@
+mkdir employee-api
+cd employee-api
+code .   
+
+Create the database file 
+Create a file named db.json inside employee-api.
+#Paste the db.json  here 
+
+npm install json-server@0.17.4  #if needed 
+npx json-server --watch db.json --port 5000
+
+FRONTEND 
+
+cd .. 
+npx create-react-app employee-client
+cd employee-client
+code .
+
+npm install axios
+#PASTE THE APP.JS code here
+
+npm start
